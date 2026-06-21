@@ -1,4 +1,4 @@
-# NOVA: Advanced AI Virtual Assistant
+# NOVA: Advanced Virtual Assistant Empowered by Sentiment Analysis for Precision and Accuracy
 
 ## 1. Project Overview
 
