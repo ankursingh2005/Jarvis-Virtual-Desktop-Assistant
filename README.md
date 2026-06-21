@@ -317,6 +317,29 @@ GitHub: https://github.com/ankursingh2005
 
 ---
 
+## Research Publication
+
+This project is based on and inspired by the research work:
+
+**NOVA: Advance Virtual Assistant Empowered by Sentiment Analysis for Precision and Accuracy**
+
+Published in the **2025 3rd International Conference on Communication, Security, and Artificial Intelligence (ICCSAI 2025)** and indexed in **IEEE Xplore Digital Library**.
+
+📄 IEEE Xplore Publication:
+
+[View Research Paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11063837?utm_source=chatgpt.com)
+
+**Authors**
+
+* Ankur Singh
+* Sumit Kumar Singh
+* Dr. Punit Kumar Chaubey
+
+**DOI:** 10.1109/ICCSAI64074.2025.11063837
+
+The research explores the development of NOVA, an AI-powered virtual assistant that integrates Natural Language Processing (NLP), Speech Recognition, Machine Learning, and Sentiment Analysis to provide intelligent, context-aware, and personalized user interactions.
+
+
 ### "NOVA aims to bridge the gap between human intent and machine execution through intelligent AI-powered assistance."
 
 
