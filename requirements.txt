@@ -1,0 +1,8 @@
+openai
+groq
+SpeechRecognition
+pyttsx3
+sounddevice
+scipy
+numpy
+requests
